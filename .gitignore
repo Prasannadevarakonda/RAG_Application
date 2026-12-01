@@ -1,12 +1,9 @@
 # Python cache and compiled files
-__pycache__/
-*.py[cod]
 *$py.class
 *.so
 .Python
 
 # Virtual environments
-.venv/
 venv/
 ENV/
 env/
@@ -19,7 +16,6 @@ env/
 # Local credentials and indexed source data
 config.yaml
 connector_configurations.json
-chroma_db/
 
 # Setup/integration artifacts containing live credentials
 AZURE_OPENAI_INTEGRATION_COMPLETE.md
