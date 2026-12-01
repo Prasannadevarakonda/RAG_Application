@@ -1,0 +1,651 @@
+[
+  {
+    "test_id": "SP_0001",
+    "category": "Authentication",
+    "component": "SharePoint",
+    "test_name": "Verify SharePoint OAuth2 authentication",
+    "description": "Validate that the application can authenticate with SharePoint using OAuth2",
+    "test_type": "functional",
+    "priority": "high",
+    "preconditions": [
+      "SharePoint credentials configured",
+      "OAuth2 app registered"
+    ],
+    "test_steps": [
+      "Send authentication request to SharePoint",
+      "Verify access token is received",
+      "Validate token expiry time",
+      "Test token refresh mechanism"
+    ],
+    "expected_result": "Authentication successful with valid access token",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "SP_0002",
+    "category": "Document Retrieval",
+    "component": "SharePoint",
+    "test_name": "Retrieve documents: fetch documents from project folder",
+    "description": "Test document retrieval from SharePoint with query: 'fetch documents from project folder'",
+    "test_type": "functional",
+    "priority": "high",
+    "preconditions": [
+      "Authenticated with SharePoint",
+      "Test documents exist"
+    ],
+    "test_steps": [
+      "Send query: 'fetch documents from project folder'",
+      "Verify API response status code is 200",
+      "Validate response contains documents",
+      "Check document metadata (title, URL, modified date)",
+      "Verify document content is accessible"
+    ],
+    "expected_result": "Documents retrieved successfully with valid metadata",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "SP_0003",
+    "category": "Document Retrieval",
+    "component": "SharePoint",
+    "test_name": "Retrieve documents: search for meeting notes",
+    "description": "Test document retrieval from SharePoint with query: 'search for meeting notes'",
+    "test_type": "functional",
+    "priority": "high",
+    "preconditions": [
+      "Authenticated with SharePoint",
+      "Test documents exist"
+    ],
+    "test_steps": [
+      "Send query: 'search for meeting notes'",
+      "Verify API response status code is 200",
+      "Validate response contains documents",
+      "Check document metadata (title, URL, modified date)",
+      "Verify document content is accessible"
+    ],
+    "expected_result": "Documents retrieved successfully with valid metadata",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "SP_0004",
+    "category": "Document Retrieval",
+    "component": "SharePoint",
+    "test_name": "Retrieve documents: retrieve latest updates",
+    "description": "Test document retrieval from SharePoint with query: 'retrieve latest updates'",
+    "test_type": "functional",
+    "priority": "high",
+    "preconditions": [
+      "Authenticated with SharePoint",
+      "Test documents exist"
+    ],
+    "test_steps": [
+      "Send query: 'retrieve latest updates'",
+      "Verify API response status code is 200",
+      "Validate response contains documents",
+      "Check document metadata (title, URL, modified date)",
+      "Verify document content is accessible"
+    ],
+    "expected_result": "Documents retrieved successfully with valid metadata",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "SP_0005",
+    "category": "Error Handling",
+    "component": "SharePoint",
+    "test_name": "Handle SharePoint connection timeout",
+    "description": "Verify graceful handling of SharePoint connection timeout",
+    "test_type": "functional",
+    "priority": "medium",
+    "preconditions": [
+      "Application deployed",
+      "Network simulation enabled"
+    ],
+    "test_steps": [
+      "Simulate network delay/timeout",
+      "Send document retrieval request",
+      "Verify appropriate error message",
+      "Check retry mechanism is triggered",
+      "Validate fallback behavior"
+    ],
+    "expected_result": "Application handles timeout gracefully with user-friendly error message",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "AZ_0006",
+    "category": "Cognitive Search",
+    "component": "Azure",
+    "test_name": "Verify Azure Cognitive Search integration",
+    "description": "Test document search using Azure Cognitive Search",
+    "test_type": "functional",
+    "priority": "high",
+    "preconditions": [
+      "Azure Cognitive Search configured",
+      "Index populated with documents"
+    ],
+    "test_steps": [
+      "Send search query to Azure endpoint",
+      "Verify search results are returned",
+      "Validate relevance scoring",
+      "Check facets and filters work correctly",
+      "Verify pagination"
+    ],
+    "expected_result": "Search returns relevant results with proper scoring",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "AZ_0007",
+    "category": "Embeddings",
+    "component": "Azure",
+    "test_name": "Generate embeddings for user query",
+    "description": "Test Azure OpenAI embedding generation",
+    "test_type": "functional",
+    "priority": "high",
+    "preconditions": [
+      "Azure OpenAI API key configured",
+      "Embedding model deployed"
+    ],
+    "test_steps": [
+      "Send text to embedding endpoint",
+      "Verify embedding vector is returned",
+      "Validate vector dimensions (e.g., 1536 for text-embedding-ada-002)",
+      "Check embedding quality with similar texts",
+      "Verify API response time"
+    ],
+    "expected_result": "Embeddings generated successfully with correct dimensions",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "AZ_0008",
+    "category": "Blob Storage",
+    "component": "Azure",
+    "test_name": "Retrieve documents from Azure Blob Storage",
+    "description": "Test document retrieval from Azure Blob Storage containers",
+    "test_type": "functional",
+    "priority": "medium",
+    "preconditions": [
+      "Blob storage container exists",
+      "Test documents uploaded"
+    ],
+    "test_steps": [
+      "List blobs in container",
+      "Download specific blob",
+      "Verify blob content",
+      "Check blob metadata",
+      "Validate access permissions"
+    ],
+    "expected_result": "Documents retrieved successfully from blob storage",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "JR_0009",
+    "category": "Authentication",
+    "component": "Jira",
+    "test_name": "Verify Jira API token authentication",
+    "description": "Validate authentication with Jira using API token",
+    "test_type": "functional",
+    "priority": "high",
+    "preconditions": [
+      "Jira API token generated",
+      "User has permissions"
+    ],
+    "test_steps": [
+      "Send request with API token",
+      "Verify authentication success",
+      "Test invalid token handling",
+      "Validate token expiry handling"
+    ],
+    "expected_result": "Authentication successful with valid API token",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "JR_0010",
+    "category": "Issue Retrieval",
+    "component": "Jira",
+    "test_name": "Jira query: fetch open issues",
+    "description": "Test Jira data retrieval: 'fetch open issues'",
+    "test_type": "functional",
+    "priority": "high",
+    "preconditions": [
+      "Authenticated with Jira",
+      "Test issues exist"
+    ],
+    "test_steps": [
+      "Execute query: 'fetch open issues'",
+      "Verify API response",
+      "Validate issue data structure",
+      "Check all required fields present",
+      "Verify custom fields if any"
+    ],
+    "expected_result": "Jira issues retrieved with complete data",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "JR_0011",
+    "category": "Issue Retrieval",
+    "component": "Jira",
+    "test_name": "Jira query: get project sprint details",
+    "description": "Test Jira data retrieval: 'get project sprint details'",
+    "test_type": "functional",
+    "priority": "high",
+    "preconditions": [
+      "Authenticated with Jira",
+      "Test issues exist"
+    ],
+    "test_steps": [
+      "Execute query: 'get project sprint details'",
+      "Verify API response",
+      "Validate issue data structure",
+      "Check all required fields present",
+      "Verify custom fields if any"
+    ],
+    "expected_result": "Jira issues retrieved with complete data",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "JR_0012",
+    "category": "Issue Retrieval",
+    "component": "Jira",
+    "test_name": "Jira query: retrieve ticket history",
+    "description": "Test Jira data retrieval: 'retrieve ticket history'",
+    "test_type": "functional",
+    "priority": "high",
+    "preconditions": [
+      "Authenticated with Jira",
+      "Test issues exist"
+    ],
+    "test_steps": [
+      "Execute query: 'retrieve ticket history'",
+      "Verify API response",
+      "Validate issue data structure",
+      "Check all required fields present",
+      "Verify custom fields if any"
+    ],
+    "expected_result": "Jira issues retrieved with complete data",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "API_0013",
+    "category": "API Endpoints",
+    "component": "Chatbot API",
+    "test_name": "Test chat endpoint - success scenario",
+    "description": "Verify /api/chat returns successful response",
+    "test_type": "functional",
+    "priority": "high",
+    "preconditions": [
+      "API server running",
+      "Valid auth token"
+    ],
+    "test_steps": [
+      "Send POST request to /api/chat",
+      "Include valid payload",
+      "Verify HTTP 200 status code",
+      "Validate response structure",
+      "Check response time < 2 seconds"
+    ],
+    "expected_result": "API returns successful response with valid data",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "API_0014",
+    "category": "API Security",
+    "component": "Chatbot API",
+    "test_name": "Test chat endpoint - unauthorized access",
+    "description": "Verify /api/chat rejects unauthorized requests",
+    "test_type": "security",
+    "priority": "high",
+    "preconditions": [
+      "API server running"
+    ],
+    "test_steps": [
+      "Send POST request without auth token",
+      "Verify HTTP 401 status code",
+      "Check error message is appropriate",
+      "Test with invalid token",
+      "Verify HTTP 403 for expired token"
+    ],
+    "expected_result": "API correctly rejects unauthorized requests",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "API_0015",
+    "category": "API Endpoints",
+    "component": "Chatbot API",
+    "test_name": "Test query endpoint - success scenario",
+    "description": "Verify /api/query returns successful response",
+    "test_type": "functional",
+    "priority": "high",
+    "preconditions": [
+      "API server running",
+      "Valid auth token"
+    ],
+    "test_steps": [
+      "Send POST request to /api/query",
+      "Include valid payload",
+      "Verify HTTP 200 status code",
+      "Validate response structure",
+      "Check response time < 2 seconds"
+    ],
+    "expected_result": "API returns successful response with valid data",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "API_0016",
+    "category": "API Security",
+    "component": "Chatbot API",
+    "test_name": "Test query endpoint - unauthorized access",
+    "description": "Verify /api/query rejects unauthorized requests",
+    "test_type": "security",
+    "priority": "high",
+    "preconditions": [
+      "API server running"
+    ],
+    "test_steps": [
+      "Send POST request without auth token",
+      "Verify HTTP 401 status code",
+      "Check error message is appropriate",
+      "Test with invalid token",
+      "Verify HTTP 403 for expired token"
+    ],
+    "expected_result": "API correctly rejects unauthorized requests",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "API_0017",
+    "category": "API Endpoints",
+    "component": "Chatbot API",
+    "test_name": "Test feedback endpoint - success scenario",
+    "description": "Verify /api/feedback returns successful response",
+    "test_type": "functional",
+    "priority": "high",
+    "preconditions": [
+      "API server running",
+      "No auth required"
+    ],
+    "test_steps": [
+      "Send POST request to /api/feedback",
+      "Include valid payload",
+      "Verify HTTP 200 status code",
+      "Validate response structure",
+      "Check response time < 2 seconds"
+    ],
+    "expected_result": "API returns successful response with valid data",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "RAG_0018",
+    "category": "RAG Pipeline",
+    "component": "End-to-End",
+    "test_name": "RAG query: What is the status of project Alpha?",
+    "description": "Multi-source query requiring data from SharePoint and Jira",
+    "test_type": "integration",
+    "priority": "high",
+    "preconditions": [
+      "All data sources connected",
+      "Vector database populated",
+      "LLM model available"
+    ],
+    "test_steps": [
+      "User sends query: 'What is the status of project Alpha?'",
+      "System generates query embedding",
+      "Retrieve relevant documents from all sources",
+      "Verify data retrieved from: SharePoint, Jira",
+      "Augment LLM prompt with retrieved context",
+      "Generate response using LLM",
+      "Verify response relevance",
+      "Check source citations included"
+    ],
+    "expected_result": "Accurate response generated using data from SharePoint, Jira",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "RAG_0019",
+    "category": "RAG Pipeline",
+    "component": "End-to-End",
+    "test_name": "RAG query: Show me recent meeting notes and action items",
+    "description": "Query requiring document retrieval and smart summarization",
+    "test_type": "integration",
+    "priority": "high",
+    "preconditions": [
+      "All data sources connected",
+      "Vector database populated",
+      "LLM model available"
+    ],
+    "test_steps": [
+      "User sends query: 'Show me recent meeting notes and action items'",
+      "System generates query embedding",
+      "Retrieve relevant documents from all sources",
+      "Verify data retrieved from: SharePoint, Azure",
+      "Augment LLM prompt with retrieved context",
+      "Generate response using LLM",
+      "Verify response relevance",
+      "Check source citations included"
+    ],
+    "expected_result": "Accurate response generated using data from SharePoint, Azure",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "RAG_0020",
+    "category": "RAG Pipeline",
+    "component": "End-to-End",
+    "test_name": "RAG query: List all high-priority bugs assigned to my team",
+    "description": "Jira-specific query with filtering",
+    "test_type": "integration",
+    "priority": "high",
+    "preconditions": [
+      "All data sources connected",
+      "Vector database populated",
+      "LLM model available"
+    ],
+    "test_steps": [
+      "User sends query: 'List all high-priority bugs assigned to my team'",
+      "System generates query embedding",
+      "Retrieve relevant documents from all sources",
+      "Verify data retrieved from: Jira",
+      "Augment LLM prompt with retrieved context",
+      "Generate response using LLM",
+      "Verify response relevance",
+      "Check source citations included"
+    ],
+    "expected_result": "Accurate response generated using data from Jira",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "INT_0021",
+    "category": "Integration",
+    "component": "Multi-Source",
+    "test_name": "Simultaneous queries to all data sources",
+    "description": "Test system handling concurrent requests to SharePoint, Azure, and Jira",
+    "test_type": "integration",
+    "priority": "high",
+    "preconditions": [
+      "All integrations active"
+    ],
+    "test_steps": [
+      "Send queries requiring data from all three sources",
+      "Verify parallel execution",
+      "Check all sources respond",
+      "Validate data aggregation",
+      "Verify no data corruption or mixing"
+    ],
+    "expected_result": "All sources respond correctly with properly aggregated data",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "INT_0022",
+    "category": "Integration",
+    "component": "Fallback",
+    "test_name": "Graceful degradation when one source fails",
+    "description": "Test system behavior when one data source is unavailable",
+    "test_type": "integration",
+    "priority": "high",
+    "preconditions": [
+      "All integrations configured"
+    ],
+    "test_steps": [
+      "Disable one data source (e.g., Jira)",
+      "Send query that would use all sources",
+      "Verify system continues with available sources",
+      "Check appropriate warning message",
+      "Validate response quality degradation is acceptable"
+    ],
+    "expected_result": "System continues operating with available sources and notifies user",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "PERF_0023",
+    "category": "Performance",
+    "component": "Response Time",
+    "test_name": "Measure end-to-end query response time",
+    "description": "Verify chatbot responds within acceptable time limits",
+    "test_type": "performance",
+    "priority": "high",
+    "preconditions": [
+      "System under normal load"
+    ],
+    "test_steps": [
+      "Send 100 sample queries",
+      "Measure response time for each",
+      "Calculate average, median, P95, P99",
+      "Verify 95% of queries respond within 3 seconds",
+      "Verify no timeouts"
+    ],
+    "expected_result": "95% of queries respond within 3 seconds",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "PERF_0024",
+    "category": "Performance",
+    "component": "Load Testing",
+    "test_name": "Concurrent user load test",
+    "description": "Test system under heavy concurrent user load",
+    "test_type": "performance",
+    "priority": "medium",
+    "preconditions": [
+      "Load testing tools configured"
+    ],
+    "test_steps": [
+      "Simulate 100 concurrent users",
+      "Each user sends 10 queries",
+      "Monitor system resources (CPU, memory, network)",
+      "Check error rate < 1%",
+      "Verify response time degradation is acceptable"
+    ],
+    "expected_result": "System handles 100 concurrent users with <1% error rate",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "SEC_0025",
+    "category": "Security",
+    "component": "Authentication",
+    "test_name": "SQL injection protection",
+    "description": "Verify system is protected against SQL injection attacks",
+    "test_type": "security",
+    "priority": "high",
+    "preconditions": [
+      "Security testing environment"
+    ],
+    "test_steps": [
+      "Send queries with SQL injection patterns",
+      "Test: ' OR '1'='1",
+      "Test: '; DROP TABLE users--",
+      "Verify inputs are sanitized",
+      "Confirm no database errors"
+    ],
+    "expected_result": "All SQL injection attempts blocked or sanitized",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "SEC_0026",
+    "category": "Security",
+    "component": "Data Access",
+    "test_name": "Verify role-based access control",
+    "description": "Test that users can only access data they're authorized for",
+    "test_type": "security",
+    "priority": "high",
+    "preconditions": [
+      "Multiple user roles configured"
+    ],
+    "test_steps": [
+      "Login as regular user",
+      "Attempt to access restricted documents",
+      "Verify access denied",
+      "Login as admin user",
+      "Verify admin can access restricted documents"
+    ],
+    "expected_result": "RBAC properly enforced across all data sources",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  },
+  {
+    "test_id": "SEC_0027",
+    "category": "Security",
+    "component": "Data Privacy",
+    "test_name": "PII data masking in logs",
+    "description": "Ensure sensitive data is not logged in plain text",
+    "test_type": "security",
+    "priority": "high",
+    "preconditions": [
+      "Logging enabled"
+    ],
+    "test_steps": [
+      "Send query containing PII (email, phone, SSN)",
+      "Check application logs",
+      "Verify PII is masked or redacted",
+      "Check API request/response logs",
+      "Verify sensitive tokens are not logged"
+    ],
+    "expected_result": "All PII and sensitive data properly masked in logs",
+    "actual_result": "",
+    "status": "Not Executed",
+    "created_date": "2026-03-12"
+  }
+]

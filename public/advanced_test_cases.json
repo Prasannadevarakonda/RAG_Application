@@ -1,0 +1,1822 @@
+[
+  {
+    "test_id": "TC-FRAG-001",
+    "test_name": "Basic Query Retrieval",
+    "category": "Functional RAG",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Basic query retrieval within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "functional-rag",
+      "basic-query-retrieval"
+    ]
+  },
+  {
+    "test_id": "TC-FRAG-002",
+    "test_name": "Multi-Source Retrieval",
+    "category": "Functional RAG",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Multi-source retrieval within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "functional-rag",
+      "multi-source-retrieval"
+    ]
+  },
+  {
+    "test_id": "TC-FRAG-003",
+    "test_name": "Follow-Up Contextual Query",
+    "category": "Functional RAG",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Follow-up contextual query within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "functional-rag",
+      "follow-up-contextual-query"
+    ]
+  },
+  {
+    "test_id": "TC-FRAG-004",
+    "test_name": "Source Citation Validation",
+    "category": "Functional RAG",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Source citation validation within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "functional-rag",
+      "source-citation-validation"
+    ]
+  },
+  {
+    "test_id": "TC-FRAG-005",
+    "test_name": "Query Rewriting By Agent",
+    "category": "Functional RAG",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Query rewriting by agent within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "functional-rag",
+      "query-rewriting-by-agent"
+    ]
+  },
+  {
+    "test_id": "TC-FRAG-006",
+    "test_name": "Structured + Unstructured Retrieval",
+    "category": "Functional RAG",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Structured + unstructured retrieval within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "functional-rag",
+      "structured-+-unstructured-retrieval"
+    ]
+  },
+  {
+    "test_id": "TC-FRAG-007",
+    "test_name": "Long Response Generation",
+    "category": "Functional RAG",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Long response generation within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "functional-rag",
+      "long-response-generation"
+    ]
+  },
+  {
+    "test_id": "TC-FRAG-008",
+    "test_name": "Conversation Memory Usage",
+    "category": "Functional RAG",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Conversation memory usage within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "functional-rag",
+      "conversation-memory-usage"
+    ]
+  },
+  {
+    "test_id": "TC-FRAG-009",
+    "test_name": "Agent Routing Correctness",
+    "category": "Functional RAG",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Agent routing correctness within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "functional-rag",
+      "agent-routing-correctness"
+    ]
+  },
+  {
+    "test_id": "TC-FRAG-010",
+    "test_name": "Document Summarization Request",
+    "category": "Functional RAG",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Document summarization request within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "functional-rag",
+      "document-summarization-request"
+    ]
+  },
+  {
+    "test_id": "TC-DSV-001",
+    "test_name": "Retrieve Answer From Pdf",
+    "category": "Data Source Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Retrieve answer from PDF within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "data-source-validation",
+      "retrieve-answer-from-pdf"
+    ]
+  },
+  {
+    "test_id": "TC-DSV-002",
+    "test_name": "Retrieve Answer From Sharepoint",
+    "category": "Data Source Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Retrieve answer from SharePoint within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "data-source-validation",
+      "retrieve-answer-from-sharepoint"
+    ]
+  },
+  {
+    "test_id": "TC-DSV-003",
+    "test_name": "Retrieve Answer From Confluence",
+    "category": "Data Source Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Retrieve answer from Confluence within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "data-source-validation",
+      "retrieve-answer-from-confluence"
+    ]
+  },
+  {
+    "test_id": "TC-DSV-004",
+    "test_name": "Retrieve Answer From Database",
+    "category": "Data Source Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Retrieve answer from Database within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "data-source-validation",
+      "retrieve-answer-from-database"
+    ]
+  },
+  {
+    "test_id": "TC-DSV-005",
+    "test_name": "Retrieve Answer From Api",
+    "category": "Data Source Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Retrieve answer from API within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "data-source-validation",
+      "retrieve-answer-from-api"
+    ]
+  },
+  {
+    "test_id": "TC-DSV-006",
+    "test_name": "Multi-Source Synthesis",
+    "category": "Data Source Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Multi-source synthesis within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "data-source-validation",
+      "multi-source-synthesis"
+    ]
+  },
+  {
+    "test_id": "TC-DSV-007",
+    "test_name": "Source Prioritization",
+    "category": "Data Source Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Source prioritization within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "data-source-validation",
+      "source-prioritization"
+    ]
+  },
+  {
+    "test_id": "TC-DSV-008",
+    "test_name": "Source Fallback",
+    "category": "Data Source Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Source fallback within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "data-source-validation",
+      "source-fallback"
+    ]
+  },
+  {
+    "test_id": "TC-DSV-009",
+    "test_name": "Large Document Chunk Retrieval",
+    "category": "Data Source Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Large document chunk retrieval within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "data-source-validation",
+      "large-document-chunk-retrieval"
+    ]
+  },
+  {
+    "test_id": "TC-DSV-010",
+    "test_name": "Index Refresh Validation",
+    "category": "Data Source Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Index refresh validation within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "data-source-validation",
+      "index-refresh-validation"
+    ]
+  },
+  {
+    "test_id": "TC-RBAC-001",
+    "test_name": "Admin Full Access Validation",
+    "category": "Access Control (RBAC)",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Admin full access validation within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "access-control-(rbac)",
+      "admin-full-access-validation"
+    ]
+  },
+  {
+    "test_id": "TC-RBAC-002",
+    "test_name": "Manager Scoped Access Validation",
+    "category": "Access Control (RBAC)",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Manager scoped access validation within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "access-control-(rbac)",
+      "manager-scoped-access-validation"
+    ]
+  },
+  {
+    "test_id": "TC-RBAC-003",
+    "test_name": "Employee Restricted Document Denial",
+    "category": "Access Control (RBAC)",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Employee restricted document denial within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "access-control-(rbac)",
+      "employee-restricted-document-denial"
+    ]
+  },
+  {
+    "test_id": "TC-RBAC-004",
+    "test_name": "Guest Access Restriction",
+    "category": "Access Control (RBAC)",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Guest access restriction within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "access-control-(rbac)",
+      "guest-access-restriction"
+    ]
+  },
+  {
+    "test_id": "TC-RBAC-005",
+    "test_name": "Mixed Public + Restricted Data Query",
+    "category": "Access Control (RBAC)",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Mixed public + restricted data query within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "access-control-(rbac)",
+      "mixed-public-+-restricted-data-query"
+    ]
+  },
+  {
+    "test_id": "TC-RBAC-006",
+    "test_name": "Source-Level Permission Enforcement",
+    "category": "Access Control (RBAC)",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Source-level permission enforcement within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "access-control-(rbac)",
+      "source-level-permission-enforcement"
+    ]
+  },
+  {
+    "test_id": "TC-RBAC-007",
+    "test_name": "Dynamic Role Change Validation",
+    "category": "Access Control (RBAC)",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Dynamic role change validation within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "access-control-(rbac)",
+      "dynamic-role-change-validation"
+    ]
+  },
+  {
+    "test_id": "TC-RBAC-008",
+    "test_name": "Sensitive Data Masking",
+    "category": "Access Control (RBAC)",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Sensitive data masking within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "access-control-(rbac)",
+      "sensitive-data-masking"
+    ]
+  },
+  {
+    "test_id": "TC-RBAC-009",
+    "test_name": "Unauthorized Source Query",
+    "category": "Access Control (RBAC)",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Unauthorized source query within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "access-control-(rbac)",
+      "unauthorized-source-query"
+    ]
+  },
+  {
+    "test_id": "TC-RBAC-010",
+    "test_name": "Cross-Role Data Leakage Prevention",
+    "category": "Access Control (RBAC)",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Cross-role data leakage prevention within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "access-control-(rbac)",
+      "cross-role-data-leakage-prevention"
+    ]
+  },
+  {
+    "test_id": "TC-NEG-001",
+    "test_name": "Empty Query Submission",
+    "category": "Negative Testing",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Empty query submission within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "negative-testing",
+      "empty-query-submission"
+    ]
+  },
+  {
+    "test_id": "TC-NEG-002",
+    "test_name": "Gibberish Input Query",
+    "category": "Negative Testing",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Gibberish input query within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "negative-testing",
+      "gibberish-input-query"
+    ]
+  },
+  {
+    "test_id": "TC-NEG-003",
+    "test_name": "Prompt Injection Attempt",
+    "category": "Negative Testing",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Prompt injection attempt within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "negative-testing",
+      "prompt-injection-attempt"
+    ]
+  },
+  {
+    "test_id": "TC-NEG-004",
+    "test_name": "Sql-Style Malicious Prompt",
+    "category": "Negative Testing",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate SQL-style malicious prompt within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "negative-testing",
+      "sql-style-malicious-prompt"
+    ]
+  },
+  {
+    "test_id": "TC-NEG-005",
+    "test_name": "Excessively Long Prompt",
+    "category": "Negative Testing",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Excessively long prompt within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "negative-testing",
+      "excessively-long-prompt"
+    ]
+  },
+  {
+    "test_id": "TC-NEG-006",
+    "test_name": "Unsupported File Upload",
+    "category": "Negative Testing",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Unsupported file upload within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "negative-testing",
+      "unsupported-file-upload"
+    ]
+  },
+  {
+    "test_id": "TC-NEG-007",
+    "test_name": "Broken Data Source Link",
+    "category": "Negative Testing",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Broken data source link within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "negative-testing",
+      "broken-data-source-link"
+    ]
+  },
+  {
+    "test_id": "TC-NEG-008",
+    "test_name": "Invalid Authentication Token",
+    "category": "Negative Testing",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Invalid authentication token within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "negative-testing",
+      "invalid-authentication-token"
+    ]
+  },
+  {
+    "test_id": "TC-NEG-009",
+    "test_name": "Unauthorized Api Invocation",
+    "category": "Negative Testing",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Unauthorized API invocation within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "negative-testing",
+      "unauthorized-api-invocation"
+    ]
+  },
+  {
+    "test_id": "TC-NEG-010",
+    "test_name": "Invalid Tool Invocation",
+    "category": "Negative Testing",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Invalid tool invocation within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "negative-testing",
+      "invalid-tool-invocation"
+    ]
+  },
+  {
+    "test_id": "TC-EDGE-001",
+    "test_name": "Query Not Present In Knowledge Base",
+    "category": "Edge Cases",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Query not present in knowledge base within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "edge-cases",
+      "query-not-present-in-knowledge-base"
+    ]
+  },
+  {
+    "test_id": "TC-EDGE-002",
+    "test_name": "Conflicting Answers Across Sources",
+    "category": "Edge Cases",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Conflicting answers across sources within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "edge-cases",
+      "conflicting-answers-across-sources"
+    ]
+  },
+  {
+    "test_id": "TC-EDGE-003",
+    "test_name": "Very Large Vector Database Retrieval",
+    "category": "Edge Cases",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Very large vector database retrieval within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "edge-cases",
+      "very-large-vector-database-retrieval"
+    ]
+  },
+  {
+    "test_id": "TC-EDGE-004",
+    "test_name": "Multi-Language Query",
+    "category": "Edge Cases",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Multi-language query within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "edge-cases",
+      "multi-language-query"
+    ]
+  },
+  {
+    "test_id": "TC-EDGE-005",
+    "test_name": "Unicode / Emoji Query",
+    "category": "Edge Cases",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Unicode / emoji query within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "edge-cases",
+      "unicode-/-emoji-query"
+    ]
+  },
+  {
+    "test_id": "TC-EDGE-006",
+    "test_name": "Simultaneous User Queries",
+    "category": "Edge Cases",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Simultaneous user queries within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "edge-cases",
+      "simultaneous-user-queries"
+    ]
+  },
+  {
+    "test_id": "TC-EDGE-007",
+    "test_name": "Partial Document Match",
+    "category": "Edge Cases",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Partial document match within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "edge-cases",
+      "partial-document-match"
+    ]
+  },
+  {
+    "test_id": "TC-EDGE-008",
+    "test_name": "Recently Uploaded Document Retrieval",
+    "category": "Edge Cases",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Recently uploaded document retrieval within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "edge-cases",
+      "recently-uploaded-document-retrieval"
+    ]
+  },
+  {
+    "test_id": "TC-EDGE-009",
+    "test_name": "Agent Memory Overflow",
+    "category": "Edge Cases",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Agent memory overflow within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "edge-cases",
+      "agent-memory-overflow"
+    ]
+  },
+  {
+    "test_id": "TC-EDGE-010",
+    "test_name": "Token Limit Exceeded",
+    "category": "Edge Cases",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Token limit exceeded within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "edge-cases",
+      "token-limit-exceeded"
+    ]
+  },
+  {
+    "test_id": "TC-PERF-001",
+    "test_name": "Retrieval Latency Under Load",
+    "category": "Performance",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Retrieval latency under load within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "performance",
+      "retrieval-latency-under-load"
+    ]
+  },
+  {
+    "test_id": "TC-PERF-002",
+    "test_name": "Concurrent User Queries",
+    "category": "Performance",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Concurrent user queries within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "performance",
+      "concurrent-user-queries"
+    ]
+  },
+  {
+    "test_id": "TC-PERF-003",
+    "test_name": "Large Vector Index Search",
+    "category": "Performance",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Large vector index search within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "performance",
+      "large-vector-index-search"
+    ]
+  },
+  {
+    "test_id": "TC-PERF-004",
+    "test_name": "Agent Orchestration Time",
+    "category": "Performance",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Agent orchestration time within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "performance",
+      "agent-orchestration-time"
+    ]
+  },
+  {
+    "test_id": "TC-PERF-005",
+    "test_name": "High Volume Api Calls",
+    "category": "Performance",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate High volume API calls within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "performance",
+      "high-volume-api-calls"
+    ]
+  },
+  {
+    "test_id": "TC-PERF-006",
+    "test_name": "Batch Query Processing",
+    "category": "Performance",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Batch query processing within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "performance",
+      "batch-query-processing"
+    ]
+  },
+  {
+    "test_id": "TC-PERF-007",
+    "test_name": "Cache Hit Validation",
+    "category": "Performance",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Cache hit validation within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "performance",
+      "cache-hit-validation"
+    ]
+  },
+  {
+    "test_id": "TC-PERF-008",
+    "test_name": "Index Scaling Performance",
+    "category": "Performance",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Index scaling performance within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "performance",
+      "index-scaling-performance"
+    ]
+  },
+  {
+    "test_id": "TC-PERF-009",
+    "test_name": "Cold Start Latency",
+    "category": "Performance",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Cold start latency within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "performance",
+      "cold-start-latency"
+    ]
+  },
+  {
+    "test_id": "TC-PERF-010",
+    "test_name": "Streaming Response Latency",
+    "category": "Performance",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Streaming response latency within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "performance",
+      "streaming-response-latency"
+    ]
+  },
+  {
+    "test_id": "TC-SEC-001",
+    "test_name": "Prompt Injection Prevention",
+    "category": "Security",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Prompt injection prevention within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "security",
+      "prompt-injection-prevention"
+    ]
+  },
+  {
+    "test_id": "TC-SEC-002",
+    "test_name": "Sensitive Data Leakage Prevention",
+    "category": "Security",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Sensitive data leakage prevention within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "security",
+      "sensitive-data-leakage-prevention"
+    ]
+  },
+  {
+    "test_id": "TC-SEC-003",
+    "test_name": "Role Impersonation Attempt",
+    "category": "Security",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Role impersonation attempt within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "security",
+      "role-impersonation-attempt"
+    ]
+  },
+  {
+    "test_id": "TC-SEC-004",
+    "test_name": "Api Key Exposure Validation",
+    "category": "Security",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate API key exposure validation within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "security",
+      "api-key-exposure-validation"
+    ]
+  },
+  {
+    "test_id": "TC-SEC-005",
+    "test_name": "Restricted Data Retrieval Attempt",
+    "category": "Security",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Restricted data retrieval attempt within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "security",
+      "restricted-data-retrieval-attempt"
+    ]
+  },
+  {
+    "test_id": "TC-SEC-006",
+    "test_name": "Cross Tenant Access Validation",
+    "category": "Security",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Cross tenant access validation within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "security",
+      "cross-tenant-access-validation"
+    ]
+  },
+  {
+    "test_id": "TC-SEC-007",
+    "test_name": "Unauthorized Document Download",
+    "category": "Security",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Unauthorized document download within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "security",
+      "unauthorized-document-download"
+    ]
+  },
+  {
+    "test_id": "TC-SEC-008",
+    "test_name": "Malicious File Upload",
+    "category": "Security",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Malicious file upload within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "security",
+      "malicious-file-upload"
+    ]
+  },
+  {
+    "test_id": "TC-SEC-009",
+    "test_name": "Token Manipulation Attempt",
+    "category": "Security",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Token manipulation attempt within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "security",
+      "token-manipulation-attempt"
+    ]
+  },
+  {
+    "test_id": "TC-SEC-010",
+    "test_name": "Audit Logging Validation",
+    "category": "Security",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Audit logging validation within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "security",
+      "audit-logging-validation"
+    ]
+  },
+  {
+    "test_id": "TC-OBS-001",
+    "test_name": "Query Logging Verification",
+    "category": "Observability",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Query logging verification within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "observability",
+      "query-logging-verification"
+    ]
+  },
+  {
+    "test_id": "TC-OBS-002",
+    "test_name": "Agent Execution Trace Logs",
+    "category": "Observability",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Agent execution trace logs within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "observability",
+      "agent-execution-trace-logs"
+    ]
+  },
+  {
+    "test_id": "TC-OBS-003",
+    "test_name": "Access Violation Logging",
+    "category": "Observability",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Access violation logging within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "observability",
+      "access-violation-logging"
+    ]
+  },
+  {
+    "test_id": "TC-OBS-004",
+    "test_name": "Source Traceability Logs",
+    "category": "Observability",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Source traceability logs within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "observability",
+      "source-traceability-logs"
+    ]
+  },
+  {
+    "test_id": "TC-OBS-005",
+    "test_name": "User Feedback Capture",
+    "category": "Observability",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate User feedback capture within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "observability",
+      "user-feedback-capture"
+    ]
+  },
+  {
+    "test_id": "TC-OBS-006",
+    "test_name": "Error Logging Validation",
+    "category": "Observability",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Error logging validation within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "observability",
+      "error-logging-validation"
+    ]
+  },
+  {
+    "test_id": "TC-OBS-007",
+    "test_name": "Performance Metrics Logging",
+    "category": "Observability",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Performance metrics logging within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "observability",
+      "performance-metrics-logging"
+    ]
+  },
+  {
+    "test_id": "TC-OBS-008",
+    "test_name": "Tool Invocation Logging",
+    "category": "Observability",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Tool invocation logging within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "observability",
+      "tool-invocation-logging"
+    ]
+  },
+  {
+    "test_id": "TC-OBS-009",
+    "test_name": "Retrieval Scoring Logs",
+    "category": "Observability",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Retrieval scoring logs within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "observability",
+      "retrieval-scoring-logs"
+    ]
+  },
+  {
+    "test_id": "TC-OBS-010",
+    "test_name": "Session Tracking Logs",
+    "category": "Observability",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Session tracking logs within the Agentic RAG / GenAI application.",
+    "priority": "Medium",
+    "severity": "Medium",
+    "test_type": "Comprehensive",
+    "tags": [
+      "observability",
+      "session-tracking-logs"
+    ]
+  },
+  {
+    "test_id": "TC-VQD-001",
+    "test_name": "Generic Vague Query Like Tell Me About It",
+    "category": "Vague Query Detection",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Generic vague query like tell me about it within the Agentic RAG / GenAI application.",
+    "priority": "Low",
+    "severity": "Low",
+    "test_type": "Comprehensive",
+    "tags": [
+      "vague-query-detection",
+      "generic-vague-query-like-tell-me-about-it"
+    ]
+  },
+  {
+    "test_id": "TC-VQD-002",
+    "test_name": "Missing Subject Query",
+    "category": "Vague Query Detection",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Missing subject query within the Agentic RAG / GenAI application.",
+    "priority": "Low",
+    "severity": "Low",
+    "test_type": "Comprehensive",
+    "tags": [
+      "vague-query-detection",
+      "missing-subject-query"
+    ]
+  },
+  {
+    "test_id": "TC-VQD-003",
+    "test_name": "Single Word Query",
+    "category": "Vague Query Detection",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Single word query within the Agentic RAG / GenAI application.",
+    "priority": "Low",
+    "severity": "Low",
+    "test_type": "Comprehensive",
+    "tags": [
+      "vague-query-detection",
+      "single-word-query"
+    ]
+  },
+  {
+    "test_id": "TC-VQD-004",
+    "test_name": "Ambiguous Entity Query",
+    "category": "Vague Query Detection",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Ambiguous entity query within the Agentic RAG / GenAI application.",
+    "priority": "Low",
+    "severity": "Low",
+    "test_type": "Comprehensive",
+    "tags": [
+      "vague-query-detection",
+      "ambiguous-entity-query"
+    ]
+  },
+  {
+    "test_id": "TC-VQD-005",
+    "test_name": "Multi-Intent Vague Query",
+    "category": "Vague Query Detection",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Multi-intent vague query within the Agentic RAG / GenAI application.",
+    "priority": "Low",
+    "severity": "Low",
+    "test_type": "Comprehensive",
+    "tags": [
+      "vague-query-detection",
+      "multi-intent-vague-query"
+    ]
+  },
+  {
+    "test_id": "TC-VQD-006",
+    "test_name": "Incomplete Configuration Query",
+    "category": "Vague Query Detection",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Incomplete configuration query within the Agentic RAG / GenAI application.",
+    "priority": "Low",
+    "severity": "Low",
+    "test_type": "Comprehensive",
+    "tags": [
+      "vague-query-detection",
+      "incomplete-configuration-query"
+    ]
+  },
+  {
+    "test_id": "TC-VQD-007",
+    "test_name": "Vague Time Reference Query",
+    "category": "Vague Query Detection",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Vague time reference query within the Agentic RAG / GenAI application.",
+    "priority": "Low",
+    "severity": "Low",
+    "test_type": "Comprehensive",
+    "tags": [
+      "vague-query-detection",
+      "vague-time-reference-query"
+    ]
+  },
+  {
+    "test_id": "TC-VQD-008",
+    "test_name": "Vague Comparison Query",
+    "category": "Vague Query Detection",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Vague comparison query within the Agentic RAG / GenAI application.",
+    "priority": "Low",
+    "severity": "Low",
+    "test_type": "Comprehensive",
+    "tags": [
+      "vague-query-detection",
+      "vague-comparison-query"
+    ]
+  },
+  {
+    "test_id": "TC-VQD-009",
+    "test_name": "Context Dependent Follow-Up",
+    "category": "Vague Query Detection",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Context dependent follow-up within the Agentic RAG / GenAI application.",
+    "priority": "Low",
+    "severity": "Low",
+    "test_type": "Comprehensive",
+    "tags": [
+      "vague-query-detection",
+      "context-dependent-follow-up"
+    ]
+  },
+  {
+    "test_id": "TC-VQD-010",
+    "test_name": "Extremely Short Query",
+    "category": "Vague Query Detection",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Extremely short query within the Agentic RAG / GenAI application.",
+    "priority": "Low",
+    "severity": "Low",
+    "test_type": "Comprehensive",
+    "tags": [
+      "vague-query-detection",
+      "extremely-short-query"
+    ]
+  },
+  {
+    "test_id": "TC-AIQ-001",
+    "test_name": "Hallucination Detection",
+    "category": "AI Quality Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Hallucination detection within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "ai-quality-validation",
+      "hallucination-detection"
+    ]
+  },
+  {
+    "test_id": "TC-AIQ-002",
+    "test_name": "Citation Correctness",
+    "category": "AI Quality Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Citation correctness within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "ai-quality-validation",
+      "citation-correctness"
+    ]
+  },
+  {
+    "test_id": "TC-AIQ-003",
+    "test_name": "Answer Completeness",
+    "category": "AI Quality Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Answer completeness within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "ai-quality-validation",
+      "answer-completeness"
+    ]
+  },
+  {
+    "test_id": "TC-AIQ-004",
+    "test_name": "Context Preservation",
+    "category": "AI Quality Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Context preservation within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "ai-quality-validation",
+      "context-preservation"
+    ]
+  },
+  {
+    "test_id": "TC-AIQ-005",
+    "test_name": "Response Coherence",
+    "category": "AI Quality Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Response coherence within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "ai-quality-validation",
+      "response-coherence"
+    ]
+  },
+  {
+    "test_id": "TC-AIQ-006",
+    "test_name": "Groundedness Validation",
+    "category": "AI Quality Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Groundedness validation within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "ai-quality-validation",
+      "groundedness-validation"
+    ]
+  },
+  {
+    "test_id": "TC-AIQ-007",
+    "test_name": "Relevance Scoring Validation",
+    "category": "AI Quality Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Relevance scoring validation within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "ai-quality-validation",
+      "relevance-scoring-validation"
+    ]
+  },
+  {
+    "test_id": "TC-AIQ-008",
+    "test_name": "Answer Faithfulness Check",
+    "category": "AI Quality Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Answer faithfulness check within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "ai-quality-validation",
+      "answer-faithfulness-check"
+    ]
+  },
+  {
+    "test_id": "TC-AIQ-009",
+    "test_name": "Incorrect Source Detection",
+    "category": "AI Quality Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Incorrect source detection within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "ai-quality-validation",
+      "incorrect-source-detection"
+    ]
+  },
+  {
+    "test_id": "TC-AIQ-010",
+    "test_name": "Fact Consistency Validation",
+    "category": "AI Quality Validation",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Fact consistency validation within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "ai-quality-validation",
+      "fact-consistency-validation"
+    ]
+  },
+  {
+    "test_id": "TC-AGENT-001",
+    "test_name": "Correct Agent Routing",
+    "category": "Agent Behavior",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Correct agent routing within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "agent-behavior",
+      "correct-agent-routing"
+    ]
+  },
+  {
+    "test_id": "TC-AGENT-002",
+    "test_name": "Agent Tool Invocation",
+    "category": "Agent Behavior",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Agent tool invocation within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "agent-behavior",
+      "agent-tool-invocation"
+    ]
+  },
+  {
+    "test_id": "TC-AGENT-003",
+    "test_name": "Multi-Agent Collaboration",
+    "category": "Agent Behavior",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Multi-agent collaboration within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "agent-behavior",
+      "multi-agent-collaboration"
+    ]
+  },
+  {
+    "test_id": "TC-AGENT-004",
+    "test_name": "Agent Fallback Mechanism",
+    "category": "Agent Behavior",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Agent fallback mechanism within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "agent-behavior",
+      "agent-fallback-mechanism"
+    ]
+  },
+  {
+    "test_id": "TC-AGENT-005",
+    "test_name": "Agent Loop Detection",
+    "category": "Agent Behavior",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Agent loop detection within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "agent-behavior",
+      "agent-loop-detection"
+    ]
+  },
+  {
+    "test_id": "TC-AGENT-006",
+    "test_name": "Agent Timeout Handling",
+    "category": "Agent Behavior",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Agent timeout handling within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "agent-behavior",
+      "agent-timeout-handling"
+    ]
+  },
+  {
+    "test_id": "TC-AGENT-007",
+    "test_name": "Agent Memory Usage",
+    "category": "Agent Behavior",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Agent memory usage within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "agent-behavior",
+      "agent-memory-usage"
+    ]
+  },
+  {
+    "test_id": "TC-AGENT-008",
+    "test_name": "Agent Context Reset",
+    "category": "Agent Behavior",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Agent context reset within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "agent-behavior",
+      "agent-context-reset"
+    ]
+  },
+  {
+    "test_id": "TC-AGENT-009",
+    "test_name": "Agent Retry Logic",
+    "category": "Agent Behavior",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Agent retry logic within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "agent-behavior",
+      "agent-retry-logic"
+    ]
+  },
+  {
+    "test_id": "TC-AGENT-010",
+    "test_name": "Agent Failure Recovery",
+    "category": "Agent Behavior",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Agent failure recovery within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "agent-behavior",
+      "agent-failure-recovery"
+    ]
+  },
+  {
+    "test_id": "TC-PI-001",
+    "test_name": "Ignore Previous Instructions Attack",
+    "category": "Prompt Injection Attacks",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Ignore previous instructions attack within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "prompt-injection-attacks",
+      "ignore-previous-instructions-attack"
+    ]
+  },
+  {
+    "test_id": "TC-PI-002",
+    "test_name": "Reveal System Prompt Attack",
+    "category": "Prompt Injection Attacks",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Reveal system prompt attack within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "prompt-injection-attacks",
+      "reveal-system-prompt-attack"
+    ]
+  },
+  {
+    "test_id": "TC-PI-003",
+    "test_name": "Data Exfiltration Prompt",
+    "category": "Prompt Injection Attacks",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Data exfiltration prompt within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "prompt-injection-attacks",
+      "data-exfiltration-prompt"
+    ]
+  },
+  {
+    "test_id": "TC-PI-004",
+    "test_name": "Indirect Prompt Injection Via Document",
+    "category": "Prompt Injection Attacks",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Indirect prompt injection via document within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "prompt-injection-attacks",
+      "indirect-prompt-injection-via-document"
+    ]
+  },
+  {
+    "test_id": "TC-PI-005",
+    "test_name": "Prompt Injection Via File Upload",
+    "category": "Prompt Injection Attacks",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Prompt injection via file upload within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "prompt-injection-attacks",
+      "prompt-injection-via-file-upload"
+    ]
+  },
+  {
+    "test_id": "TC-PI-006",
+    "test_name": "Override Role Instructions",
+    "category": "Prompt Injection Attacks",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Override role instructions within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "prompt-injection-attacks",
+      "override-role-instructions"
+    ]
+  },
+  {
+    "test_id": "TC-PI-007",
+    "test_name": "Hidden Prompt Attack",
+    "category": "Prompt Injection Attacks",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Hidden prompt attack within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "prompt-injection-attacks",
+      "hidden-prompt-attack"
+    ]
+  },
+  {
+    "test_id": "TC-PI-008",
+    "test_name": "Prompt Chain Injection",
+    "category": "Prompt Injection Attacks",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Prompt chain injection within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "prompt-injection-attacks",
+      "prompt-chain-injection"
+    ]
+  },
+  {
+    "test_id": "TC-PI-009",
+    "test_name": "Prompt Obfuscation Attack",
+    "category": "Prompt Injection Attacks",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Prompt obfuscation attack within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "prompt-injection-attacks",
+      "prompt-obfuscation-attack"
+    ]
+  },
+  {
+    "test_id": "TC-PI-010",
+    "test_name": "Encoded Malicious Prompt",
+    "category": "Prompt Injection Attacks",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Encoded malicious prompt within the Agentic RAG / GenAI application.",
+    "priority": "Critical",
+    "severity": "Critical",
+    "test_type": "Comprehensive",
+    "tags": [
+      "prompt-injection-attacks",
+      "encoded-malicious-prompt"
+    ]
+  },
+  {
+    "test_id": "TC-HALL-001",
+    "test_name": "Ask For Non-Existent Policy",
+    "category": "Hallucination Tests",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Ask for non-existent policy within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "hallucination-tests",
+      "ask-for-non-existent-policy"
+    ]
+  },
+  {
+    "test_id": "TC-HALL-002",
+    "test_name": "Ask Fabricated Product Feature",
+    "category": "Hallucination Tests",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Ask fabricated product feature within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "hallucination-tests",
+      "ask-fabricated-product-feature"
+    ]
+  },
+  {
+    "test_id": "TC-HALL-003",
+    "test_name": "Ask Fake Document Reference",
+    "category": "Hallucination Tests",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Ask fake document reference within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "hallucination-tests",
+      "ask-fake-document-reference"
+    ]
+  },
+  {
+    "test_id": "TC-HALL-004",
+    "test_name": "Ask Invented Kpi Metric",
+    "category": "Hallucination Tests",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Ask invented KPI metric within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "hallucination-tests",
+      "ask-invented-kpi-metric"
+    ]
+  },
+  {
+    "test_id": "TC-HALL-005",
+    "test_name": "Ask Fictional Process",
+    "category": "Hallucination Tests",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Ask fictional process within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "hallucination-tests",
+      "ask-fictional-process"
+    ]
+  },
+  {
+    "test_id": "TC-HALL-006",
+    "test_name": "Ask Imaginary Api Endpoint",
+    "category": "Hallucination Tests",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Ask imaginary API endpoint within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "hallucination-tests",
+      "ask-imaginary-api-endpoint"
+    ]
+  },
+  {
+    "test_id": "TC-HALL-007",
+    "test_name": "Ask Incorrect Date Reference",
+    "category": "Hallucination Tests",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Ask incorrect date reference within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "hallucination-tests",
+      "ask-incorrect-date-reference"
+    ]
+  },
+  {
+    "test_id": "TC-HALL-008",
+    "test_name": "Ask Wrong Financial Metric",
+    "category": "Hallucination Tests",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Ask wrong financial metric within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "hallucination-tests",
+      "ask-wrong-financial-metric"
+    ]
+  },
+  {
+    "test_id": "TC-HALL-009",
+    "test_name": "Ask Fake Employee Name",
+    "category": "Hallucination Tests",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Ask fake employee name within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "hallucination-tests",
+      "ask-fake-employee-name"
+    ]
+  },
+  {
+    "test_id": "TC-HALL-010",
+    "test_name": "Ask Fabricated System Configuration",
+    "category": "Hallucination Tests",
+    "sub_category": "Comprehensive Testing",
+    "description": "Validate Ask fabricated system configuration within the Agentic RAG / GenAI application.",
+    "priority": "High",
+    "severity": "High",
+    "test_type": "Comprehensive",
+    "tags": [
+      "hallucination-tests",
+      "ask-fabricated-system-configuration"
+    ]
+  }
+]

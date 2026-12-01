@@ -1,0 +1,77 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Local credentials and indexed source data
+config.yaml
+connector_configurations.json
+chroma_db/
+
+# Setup/integration artifacts containing live credentials
+AZURE_OPENAI_INTEGRATION_COMPLETE.md
+JIRA_INTEGRATION_GUIDE.md
+SETUP_COMPLETE.md
+SETUP_INSTRUCTIONS.md
+IMPLEMENTATION_COMPLETE.md
+OPENAI_INTEGRATION_ENHANCEMENT.md
+check_azure_index.py
+test_azure_search_query.py
+test_jira_connection.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node modules and frontend build
+node_modules/
+dist/
+build/
+.next/
+.cache/
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Test outputs
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+*.cover
+
+# Generated files
+*.xlsx
+*.xls
+!requirements.txt
+*.backup.*
+*.bak
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.temp
+*.TMP
+~$*

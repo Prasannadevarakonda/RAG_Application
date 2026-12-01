@@ -1,0 +1,14 @@
+pyyaml==6.0.1
+pandas==2.0.3
+openpyxl==3.1.2
+requests==2.31.0
+requests-ntlm==1.2.0
+msal==1.26.0
+Office365-REST-Python-Client==2.5.3
+pytest==7.4.3
+pytest-asyncio==0.21.1
+fastapi==0.109.0
+uvicorn==0.27.0
+pydantic==2.5.0
+openai>=1.0.0
+python-dotenv>=0.19.0
